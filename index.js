@@ -283,7 +283,7 @@ function cell(label, value, x, y, width, height, imageWidth) {
 
 function text(value, x, y, size, color, anchor, italic) {
   const style = italic ? "font-style:italic;font-weight:700;" : "font-weight:700;";
-  return `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Georgia, serif" font-size="${size}" fill="${color}" stroke="rgba(255,255,255,0.65)" stroke-width="1" paint-order="stroke" style="${style}">${value}</text>`;
+  return `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="${size}" fill="${color}" stroke="rgba(255,255,255,0.65)" stroke-width="1" paint-order="stroke" style="${style}">${value}</text>`;
 }
 
 async function svgOverlay(width, height, svg) {
